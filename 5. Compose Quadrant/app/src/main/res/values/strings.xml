@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Compose Quadrant</string>
+    <string name="compose1_header">Text composable</string>
+    <string name="compose1_body">Displays text and follows the recommended Material Design guidelines.</string>
+    <string name="compose2_header">Image composable</string>
+    <string name="compose2_body">Creates a composable that lays out and draws a given Painter class object.</string>
+    <string name="compose3_header">Row composable</string>
+    <string name="compose3_body">A layout composable that places its children in a horizontal sequence.</string>
+    <string name="compose4_header">Column composable</string>
+    <string name="compose4_body">A layout composable that places its children in a vertical sequence.</string>
+</resources>

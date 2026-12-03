@@ -1,0 +1,52 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/tmp/
+!**/src/main/gen/
+
+# Local modification to Gradle build cache
+.gradle-app-managed/
+
+# Keep build files clean
+!**/src/main/**/~
+!**/src/main/**/#
+!**/src/main/**/.#*
+
+# Kotlin Module files  
+*.kotlin_module
+*.kotlin_module.bin
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iwl
+.classpath
+.project
+.settings/
+
+# Android Studio
+*.iml
+.local/
+.gradle/
+
+# Android SDK
+*.apk
+*.ap_
+*.aab
+
+# ProGuard
+proguard/
+*.retrace
+
+# Coverage
+jacoco/
+.coverage/
+
+# Dependencies
+**/*.jar
+!**/src/main/gen/
+
+# OS
+.DS_Store
+Thumbs.db

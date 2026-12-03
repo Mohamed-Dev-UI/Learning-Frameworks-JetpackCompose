@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Business Card</string>
+    <string name="full_name">Mohamed Gamal Khalil</string>
+    <string name="title">Android Developer | UI/UX Designer</string>
+    <string name="email">mohamedgamal1dev@gmail.com</string>
+    <string name="phone_number">+20 15 59 400 107</string>
+</resources>
